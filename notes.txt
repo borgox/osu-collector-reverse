@@ -1,0 +1,20 @@
+Line: 14203
+Func: cp()
+Action: Auto Updater 
+Patch: Could make it not auto-update
+
+Line: 3952
+Func: none
+Aciton: Constant Variables
+Patch:  could edit constants 
+const Ur = 15, // Max concurrent checking operations
+const Lr = {
+    [re.OsuCollector]: 5,  // Max concurrent downloads from OsuCollector
+    [re.Beatconnect]: 1    // Max concurrent downloads from Beatconnect
+},
+const Cr = 10, // Another limit constant
+
+Line: 543
+Func: oo()
+Action: Handles auth cookies
+Patch: Skip Auth

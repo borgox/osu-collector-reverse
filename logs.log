@@ -1,0 +1,14 @@
+[1768:1229/172006.552:FATAL:asar_util.cc(144)] Integrity check failed for asar archive (1787b267216be9c38c2e9b4e0bad07bcf736141f7beb409dc981e35e2108cfeb vs aebc6741d0f353da87756011b80bc72177613b56fa411e73897626195df936f0) 
+[1768:1229/172006.553:ERROR:crashpad_client_win.cc(869)] not connected
+[2025-12-29 14:43:11.347] [info] Squirrel started, quitting 
+[2025-12-29 14:43:26.794] [info] Another instance is running, quitting 
+[2025-12-29 14:43:55.838] [info] Another instance is running, quitting 
+[2025-12-29 14:43:59.948] [warn] Failed while to check if osu!.exe is running; assuming it is not running. 
+[2025-12-29 14:44:00.173] [info] Successfully merged collection 19478 into 8 bytes collection.db in 218 ms 
+[2025-12-29 14:44:00.177] [info] Created collection backup: collection-osucollector-backup-2025-week53.db 
+[2025-12-29 14:44:00.177] [info] Writing to file: C:\Users\borgo\AppData\Local\osu!\collection.db 
+[2025-12-29 14:45:32.514] [info] Another instance is running, quitting 
+[2025-12-29 14:45:34.874] [warn] Failed while to check if osu!.exe is running; assuming it is not running. 
+[2025-12-29 14:45:35.234] [info] Successfully merged collection 18918 into 5.68 KB collection.db in 355 ms 
+[2025-12-29 14:45:35.236] [info] skipping backup; backup already exists for this week 
+[2025-12-29 14:45:35.236] [info] Writing to file: C:\Users\borgo\AppData\Local\osu!\collection.db
